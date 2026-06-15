@@ -1,0 +1,57 @@
+/* ============================
+   GLOBALS - Reset + Variáveis + Body
+   ============================= */
+
+:root {
+  --bg: #0b0c10;
+  --bg-card: #13151c;
+  --bg-card-hover: #181b24;
+  --border: rgba(255, 255, 255, 0.07);
+  --border-active: rgba(190, 155, 100, 0.5);
+
+  --gold: #c9a96e;
+  --gold-light: #e2c89a;
+  --gold-glow: rgba(201, 169, 110, 0.18);
+  --gold-glow-strong: rgba(201, 169, 110, 0.35);
+
+  --text-primary: #f0ece4;
+  --text-secondary: #9a9490;
+  --text-muted: #5e5b56;
+
+  --slot-bg: #161820;
+  --slot-border: rgba(255, 255, 255, 0.08);
+  --slot-hover: #1e2030;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+
+  --shadow-card: 0 4px 24px rgba(0,0,0,0.4);
+  --shadow-glow: 0 0 40px rgba(201, 169, 110, 0.12);
+
+  --font: 'Geist', system-ui, -apple-system, sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button {
+  font-family: inherit;
+}
